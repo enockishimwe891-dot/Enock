@@ -1,0 +1,9 @@
+import './Header.css'
+
+function Header() {
+  return (
+    <h1 className="h1">Hello garden tss</h1>
+  );
+}
+
+export default Header;

@@ -1,0 +1,37 @@
+/* Page setup */
+body {
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg, #1d2671, #c33764);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* h1 styling */
+.h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 24px 48px;
+  border-radius: 14px;
+  background: #ffffff26;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 30px #00000059;
+  animation: slideIn 1s ease-out;
+}
+
+/* Animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
